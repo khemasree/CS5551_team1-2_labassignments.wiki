@@ -22,4 +22,4 @@ Node and NPM: Installation is done.Please find the attached screenshots for refe
 ![](https://github.com/khemasree/CS5551_team1-2_labassignments/blob/master/Documentation/node.PNG)
 
 Android : Done installing Android application, Please find the screenshot attached 
-https://github.com/khemasree/CS5551_team1-2_labassignments/blob/master/Documentation/android.PNG
+![](https://github.com/khemasree/CS5551_team1-2_labassignments/blob/master/Documentation/android.PNG)
